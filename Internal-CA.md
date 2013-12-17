@@ -9,7 +9,7 @@ certified-ca C="US" ST="CA" L="San Francisco" O="Example" CN="Example CA"
 ## Trust your CA on all your boxen
 
 * [Linux](Trust-your-CA-on-Linux)
-* [OS X](Trust-OSX)
+* [OS X](Trust-your-CA-on-OSX)
 
 ## Generate certificates
 
