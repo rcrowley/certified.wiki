@@ -30,3 +30,9 @@ certified CN="internal.example.com" +"*.internal.example.com"
 ```sh
 certified CN="ops.example.com" +"git.ops.example.com" +"jenkins.ops.example.com"
 ```
+
+### Certificate for an IP address
+
+```sh
+certified CN="localhost" +"127.0.0.1"
+```
