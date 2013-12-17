@@ -5,6 +5,6 @@
 
 ## Tutorials
 
-* [Internal CA](Internal CA)
+* [Internal CA](Internal-CA)
 * [Trust your CA on Linux](Trust-your-CA-on-Linux)
 * [Trust your CA on OS X](Trust-your-CA-on-OS-X)
