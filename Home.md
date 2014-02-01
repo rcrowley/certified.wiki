@@ -2,6 +2,9 @@
 
 * [`certified`(1)](http://rcrowley.github.io/certified/certified.1.html)
 * [`certified-ca`(1)](http://rcrowley.github.io/certified/certified-ca.1.html)
+* [`certified-csr`(1)](http://rcrowley.github.io/certified/certified-csr.1.html)
+* [`certified-crt`(1)](http://rcrowley.github.io/certified/certified-crt.1.html)
+* [`certified-revoke`(1)](http://rcrowley.github.io/certified/certified-revoke.1.html)
 
 ## Tutorials
 
