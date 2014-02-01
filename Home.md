@@ -11,3 +11,4 @@
 * [Internal CA](wiki/Internal-CA)
 * [Trust your CA on Linux](wiki/Trust-your-CA-on-Linux)
 * [Trust your CA on OS X](wiki/Trust-your-CA-on-OS-X)
+* [Backup your CA](wiki/Backup-your-CA)
