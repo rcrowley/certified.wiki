@@ -39,4 +39,4 @@ certified CN="localhost" +"127.0.0.1"
 
 ## Install your certificates
 
-This varies wildly from server to server but all TLS servers will need your certificate and private key, which are stored <code><em>db</em>/certs/<em>name</em>.crt</code> and <code><em>db</em>/private/<em>name</em>.key</code>.  (<code><em>db</em></code> is `etc/ssl` by default and <code><em>name</em></code> is derived from the common name of the certificate.)
+This varies wildly from server to server but all TLS servers will need your certificate and private key, which are stored in <code><em>db</em>/certs/<em>name</em>.crt</code> and <code><em>db</em>/private/<em>name</em>.key</code>, respectively.  (<code><em>db</em></code> is `etc/ssl` by default and <code><em>name</em></code> is derived from the common name of the certificate.)
