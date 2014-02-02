@@ -14,8 +14,10 @@ certified --issuer="Example Intermediate CA" CN="example.com"
 
 ## Install your certificates
 
-```sh
-cat "etc/ssl/certs/example.com.crt" "etc/ssl/certs/example-intermediate-ca.crt" >"etc/ssl/certs/example.com.chain.crt"
-```
+Chain your certificate with the intermediate CA certificate.
+
+<div class="highlight highlight-sh"><pre>cat "<em>db</em>/certs/example.com.crt" "<em>db</em>/certs/example-intermediate-ca.crt" &gt;"<em>db</em>/certs/example.com-chain.crt"</pre></div>
+
+(<code><em>db</em></code> is `etc/ssl` by default.)
 
 Now use the certificate chain as you would any other certificate.  The [Install your certificates](https://github.com/rcrowley/certified/wiki/Internal-CA#wiki-install-your-certificates) section of the [Internal CA](https://github.com/rcrowley/certified/wiki/Internal-CA) wiki page may be helpful.
