@@ -1,4 +1,4 @@
-Follow these steps to generate an intermediate internal CA for generating certificates without requiring the root CA's password.
+Follow these steps to generate an intermediate internal CA for generating certificates without requiring the root CA's password or even the root CA to be online.
 
 ## Generate the intermediate CA
 
