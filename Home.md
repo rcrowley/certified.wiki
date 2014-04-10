@@ -4,6 +4,7 @@
 * [`certified-ca`(1)](http://rcrowley.github.io/certified/certified-ca.1.html)
 * [`certified-csr`(1)](http://rcrowley.github.io/certified/certified-csr.1.html)
 * [`certified-crt`(1)](http://rcrowley.github.io/certified/certified-crt.1.html)
+* [`certified-ls`(1)](http://rcrowley.github.io/certified/certified-ls.1.html)
 * [`certified-revoke`(1)](http://rcrowley.github.io/certified/certified-revoke.1.html)
 * [`certified-yaml`(1)](http://rcrowley.github.io/certified/certified-yaml.1.html)
 
