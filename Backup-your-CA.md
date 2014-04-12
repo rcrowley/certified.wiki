@@ -11,3 +11,7 @@ Restore
 -------
 
 <div class="highlight highlight-sh"><pre>gpg --decrypt &lt;"ssl.tar.gz.gpg" | tar Cxz "<em>etc/ssl</em>"</pre></div>
+
+----
+
+Next: [Revoke certificates](Revoke-certificates)
