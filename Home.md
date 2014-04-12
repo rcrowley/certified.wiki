@@ -10,7 +10,10 @@
 
 ## Tutorials
 
-* [Internal CA](wiki/Internal-CA)
-* [Trust your CA on Linux](wiki/Trust-your-CA-on-Linux)
-* [Trust your CA on OS X](wiki/Trust-your-CA-on-OS-X)
+* [Your very own CA](wiki/Your-very-own-CA)
+* [Trust your CA](wiki/Trust-your-CA)
+* [Generate and sign certificates](wiki/Generate-and-sign-certificates)
+* [Install your certificates](wiki/Install-your-certificates)
 * [Backup your CA](wiki/Backup-your-CA)
+* [Revoke certificates](wiki/Revoke-certificates)
+* [Revoke the intermediate CA certificate](wiki/Revoke-the-intermediate-CA-certificate)
