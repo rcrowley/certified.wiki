@@ -6,3 +6,7 @@ Nginx
 Place both certificates in the certificate chain in a file.  (The certificate comes first followed by the intermediate CA certificate.)  Give the pathname of that file to Nginx as [`ssl_certificate`](http://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_certificate).
 
 Place the private key in another file.  Give the pathname of that file to Nginx as [`ssl_certificate_key`](http://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_certificate_key).
+
+----
+
+Next: [Backup your CA](Backup-your-CA)
