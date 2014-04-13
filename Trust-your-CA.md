@@ -5,8 +5,8 @@ You need to trust your root CA on all your boxen, be they laptops or servers.
 
 You'll also need to trust your CA when you make requests to services using certificates signed by your CA.  (You're not ignoring certificate verification errors, are you?)
 
-* [Go](Trust-your-ca-in-Go)
-* [Node.js](Trust-your-ca-in-Go)
+* [Go](Trust-your-CA-in-Go)
+* [Node.js](Trust-your-CA-in-Node.js)
 * **TODO**
 
 ----
