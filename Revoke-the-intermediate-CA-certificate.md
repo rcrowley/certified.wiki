@@ -1,4 +1,6 @@
-**TODO**
+```sh
+certified-ca --revoke
+```
 
 ----
 
