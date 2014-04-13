@@ -2,4 +2,4 @@
 
 ----
 
-Next: [Home](.)
+Next: [Home](../wiki)
