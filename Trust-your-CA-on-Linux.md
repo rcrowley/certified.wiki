@@ -12,5 +12,9 @@ More information: https://fedoraproject.org/wiki/Features/SharedSystemCertificat
 
 ## Arch
 
-1. Copy the certificate from <code><em>db</em>/certs/root-ca.crt</code> to <code>/etc/ca-certificates/trust-source/anchors/<em>company</em>-ca.crt</code>.  (<code><em>db</em></code> is `etc/ssl` by default and <code><em>company</em></code> should be your company's name.)
+Run <code>trust anchor <em>db</em>/certs/root-ca.crt</code> (as root) to import the CA automatically.
+
+Manual method:
+
+1. Copy the certificate from <code><em>db</em>/certs/root-ca.crt</code> to <code>/etc/ca-certificates/trust-source/anchors/<em>company</em>-ca.crt</code>.
 2. Run `update-ca-trust`. This program is part of the "ca-certificates" package
